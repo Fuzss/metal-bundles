@@ -43,6 +43,7 @@ public class ModItemTagProvider extends AbstractTagProvider<Item> {
         this.addMetalBundleTag(ModRegistry.NETHERITE_BUNDLES_ITEM_TAG_KEY,
                 ModRegistry.NETHERITE_BUNDLE_ITEM,
                 ModRegistry.NETHERITE_BUNDLE_ITEMS);
+        this.tag("inventoryessentials:bundles").addTag(ModRegistry.BUNDLES_ITEM_TAG_KEY);
     }
 
     private void addMetalBundleTag(TagKey<Item> tagKey, Holder.Reference<Item> bundleItem, Map<DyeColor, Holder.Reference<Item>> bundleItems) {
