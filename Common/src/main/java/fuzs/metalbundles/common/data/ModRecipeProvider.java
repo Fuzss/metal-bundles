@@ -1,7 +1,8 @@
 package fuzs.metalbundles.common.data;
 
 import fuzs.metalbundles.common.MetalBundles;
-import fuzs.metalbundles.common.init.ModRegistry;
+import fuzs.metalbundles.common.init.ModItems;
+import fuzs.metalbundles.common.init.ModTags;
 import fuzs.puzzleslib.common.api.data.v3.recipes.AbstractRecipeProvider;
 import net.minecraft.advancements.Advancement;
 import net.minecraft.core.Holder;
@@ -25,36 +26,36 @@ public class ModRecipeProvider extends AbstractRecipeProvider {
 
     @Override
     public void buildRecipes() {
-        this.bundleRecipes(ModRegistry.COPPER_BUNDLES_ITEM_TAG_KEY,
+        this.bundleRecipes(ModTags.Items.COPPER_BUNDLES_ITEM_TAG,
                 Items.COPPER_INGOT,
                 Items.BUNDLE.builtInRegistryHolder(),
-                ModRegistry.COPPER_BUNDLE_ITEM,
+                ModItems.COPPER_BUNDLE_ITEM,
                 Items.DYED_BUNDLE.map(Item::builtInRegistryHolder),
-                ModRegistry.DYED_COPPER_BUNDLE_ITEM);
-        this.bundleRecipes(ModRegistry.IRON_BUNDLES_ITEM_TAG_KEY,
+                ModItems.DYED_COPPER_BUNDLE_ITEM);
+        this.bundleRecipes(ModTags.Items.IRON_BUNDLES_ITEM_TAG,
                 Items.IRON_INGOT,
-                ModRegistry.COPPER_BUNDLE_ITEM,
-                ModRegistry.IRON_BUNDLE_ITEM,
-                ModRegistry.DYED_COPPER_BUNDLE_ITEM,
-                ModRegistry.DYED_IRON_BUNDLE_ITEM);
-        this.bundleRecipes(ModRegistry.GOLDEN_BUNDLES_ITEM_TAG_KEY,
+                ModItems.COPPER_BUNDLE_ITEM,
+                ModItems.IRON_BUNDLE_ITEM,
+                ModItems.DYED_COPPER_BUNDLE_ITEM,
+                ModItems.DYED_IRON_BUNDLE_ITEM);
+        this.bundleRecipes(ModTags.Items.GOLDEN_BUNDLES_ITEM_TAG,
                 Items.GOLD_INGOT,
-                ModRegistry.IRON_BUNDLE_ITEM,
-                ModRegistry.GOLDEN_BUNDLE_ITEM,
-                ModRegistry.DYED_IRON_BUNDLE_ITEM,
-                ModRegistry.DYED_GOLDEN_BUNDLE_ITEM);
-        this.bundleRecipes(ModRegistry.DIAMOND_BUNDLES_ITEM_TAG_KEY,
+                ModItems.IRON_BUNDLE_ITEM,
+                ModItems.GOLDEN_BUNDLE_ITEM,
+                ModItems.DYED_IRON_BUNDLE_ITEM,
+                ModItems.DYED_GOLDEN_BUNDLE_ITEM);
+        this.bundleRecipes(ModTags.Items.DIAMOND_BUNDLES_ITEM_TAG,
                 Items.DIAMOND,
-                ModRegistry.GOLDEN_BUNDLE_ITEM,
-                ModRegistry.DIAMOND_BUNDLE_ITEM,
-                ModRegistry.DYED_GOLDEN_BUNDLE_ITEM,
-                ModRegistry.DYED_DIAMOND_BUNDLE_ITEM);
-        this.bundleRecipes(ModRegistry.NETHERITE_BUNDLES_ITEM_TAG_KEY,
+                ModItems.GOLDEN_BUNDLE_ITEM,
+                ModItems.DIAMOND_BUNDLE_ITEM,
+                ModItems.DYED_GOLDEN_BUNDLE_ITEM,
+                ModItems.DYED_DIAMOND_BUNDLE_ITEM);
+        this.bundleRecipes(ModTags.Items.NETHERITE_BUNDLES_ITEM_TAG,
                 Items.NETHERITE_INGOT,
-                ModRegistry.DIAMOND_BUNDLE_ITEM,
-                ModRegistry.NETHERITE_BUNDLE_ITEM,
-                ModRegistry.DYED_DIAMOND_BUNDLE_ITEM,
-                ModRegistry.DYED_NETHERITE_BUNDLE_ITEM);
+                ModItems.DIAMOND_BUNDLE_ITEM,
+                ModItems.NETHERITE_BUNDLE_ITEM,
+                ModItems.DYED_DIAMOND_BUNDLE_ITEM,
+                ModItems.DYED_NETHERITE_BUNDLE_ITEM);
     }
 
     private void bundleRecipes(TagKey<Item> tag, Item ingredient, Holder.Reference<Item> bundle, Holder.Reference<Item> result, ColorCollection<Holder.Reference<Item>> dyedBundle, ColorCollection<Holder.Reference<Item>> dyedResult) {

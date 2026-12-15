@@ -15,7 +15,7 @@ public class MetalBundlesNeoForge {
     public MetalBundlesNeoForge() {
         ModConstructor.construct(MetalBundles.MOD_ID, MetalBundles::new);
         DataProviderBuilder.of(MetalBundles.MOD_ID)
-                .add(ItemStorage.Definition.REGISTRY_KEY, new ModItemStorageProvider())
+                .addWorldBootstrap(ItemStorage.Definition.REGISTRY_KEY, new ModItemStorageProvider())
                 .addRecipeProvider(ModRecipeProvider::new)
                 .addProvider(ModItemTagsProvider::new);
     }

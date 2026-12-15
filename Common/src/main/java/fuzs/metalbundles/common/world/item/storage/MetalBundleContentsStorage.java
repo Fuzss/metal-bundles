@@ -8,6 +8,7 @@ import fuzs.iteminteractions.common.api.v2.world.item.storage.StorageOptions;
 import fuzs.metalbundles.common.MetalBundles;
 import fuzs.metalbundles.common.config.ServerConfig;
 import fuzs.metalbundles.common.init.ModRegistry;
+import fuzs.metalbundles.common.init.ModTags;
 import net.minecraft.world.item.ItemStack;
 import org.apache.commons.lang3.math.Fraction;
 
@@ -35,15 +36,15 @@ public class MetalBundleContentsStorage extends BundleContentsStorage {
     }
 
     private int getConfigBasedCapacityMultiplier(ItemStack itemStack) {
-        if (itemStack.is(ModRegistry.COPPER_BUNDLES_ITEM_TAG_KEY)) {
+        if (itemStack.is(ModTags.Items.COPPER_BUNDLES_ITEM_TAG)) {
             return MetalBundles.CONFIG.get(ServerConfig.class).copperCapacityMultiplier;
-        } else if (itemStack.is(ModRegistry.IRON_BUNDLES_ITEM_TAG_KEY)) {
+        } else if (itemStack.is(ModTags.Items.IRON_BUNDLES_ITEM_TAG)) {
             return MetalBundles.CONFIG.get(ServerConfig.class).ironCapacityMultiplier;
-        } else if (itemStack.is(ModRegistry.GOLDEN_BUNDLES_ITEM_TAG_KEY)) {
+        } else if (itemStack.is(ModTags.Items.GOLDEN_BUNDLES_ITEM_TAG)) {
             return MetalBundles.CONFIG.get(ServerConfig.class).goldenCapacityMultiplier;
-        } else if (itemStack.is(ModRegistry.DIAMOND_BUNDLES_ITEM_TAG_KEY)) {
+        } else if (itemStack.is(ModTags.Items.DIAMOND_BUNDLES_ITEM_TAG)) {
             return MetalBundles.CONFIG.get(ServerConfig.class).diamondCapacityMultiplier;
-        } else if (itemStack.is(ModRegistry.NETHERITE_BUNDLES_ITEM_TAG_KEY)) {
+        } else if (itemStack.is(ModTags.Items.NETHERITE_BUNDLES_ITEM_TAG)) {
             return MetalBundles.CONFIG.get(ServerConfig.class).netheriteCapacityMultiplier;
         } else {
             return -1;

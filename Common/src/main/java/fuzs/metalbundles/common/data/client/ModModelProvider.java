@@ -1,7 +1,7 @@
 package fuzs.metalbundles.common.data.client;
 
 import fuzs.metalbundles.common.MetalBundles;
-import fuzs.metalbundles.common.init.ModRegistry;
+import fuzs.metalbundles.common.init.ModItems;
 import fuzs.puzzleslib.common.api.client.data.v3.models.AbstractModelProvider;
 import fuzs.puzzleslib.common.api.client.data.v3.models.ItemModelGenerationHelper;
 import fuzs.puzzleslib.common.api.client.data.v3.models.ModelLocationHelper;
@@ -30,28 +30,28 @@ public class ModModelProvider extends AbstractModelProvider {
     @Override
     public void addItemModels(ItemModelGenerators itemModelGenerators) {
         this.createMetalBundleItem(itemModelGenerators,
-                ModRegistry.COPPER_BUNDLE_ITEM.value(),
-                ModRegistry.DYED_COPPER_BUNDLE_ITEM,
+                ModItems.COPPER_BUNDLE_ITEM.value(),
+                ModItems.DYED_COPPER_BUNDLE_ITEM,
                 "copper_bundle_string",
                 "copper_bundle_open_string");
         this.createMetalBundleItem(itemModelGenerators,
-                ModRegistry.IRON_BUNDLE_ITEM.value(),
-                ModRegistry.DYED_IRON_BUNDLE_ITEM,
+                ModItems.IRON_BUNDLE_ITEM.value(),
+                ModItems.DYED_IRON_BUNDLE_ITEM,
                 "iron_bundle_string",
                 "iron_bundle_open_string");
         this.createMetalBundleItem(itemModelGenerators,
-                ModRegistry.GOLDEN_BUNDLE_ITEM.value(),
-                ModRegistry.DYED_GOLDEN_BUNDLE_ITEM,
+                ModItems.GOLDEN_BUNDLE_ITEM.value(),
+                ModItems.DYED_GOLDEN_BUNDLE_ITEM,
                 "golden_bundle_string",
                 "golden_bundle_open_string");
         this.createMetalBundleItem(itemModelGenerators,
-                ModRegistry.DIAMOND_BUNDLE_ITEM.value(),
-                ModRegistry.DYED_DIAMOND_BUNDLE_ITEM,
+                ModItems.DIAMOND_BUNDLE_ITEM.value(),
+                ModItems.DYED_DIAMOND_BUNDLE_ITEM,
                 "diamond_bundle_string",
                 "diamond_bundle_open_string");
         this.createMetalBundleItem(itemModelGenerators,
-                ModRegistry.NETHERITE_BUNDLE_ITEM.value(),
-                ModRegistry.DYED_NETHERITE_BUNDLE_ITEM,
+                ModItems.NETHERITE_BUNDLE_ITEM.value(),
+                ModItems.DYED_NETHERITE_BUNDLE_ITEM,
                 "netherite_bundle_string",
                 "netherite_bundle_open_string");
     }
